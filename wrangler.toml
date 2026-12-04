@@ -1,0 +1,11 @@
+name = "celestial-dream"
+compatibility_date = "2026-12-04"
+pages_build_output_dir = "./dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "celestial-dream-registrations"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+[vars]
+# Set ADMIN_PASSWORD as a secret with: npx wrangler pages secret put ADMIN_PASSWORD
